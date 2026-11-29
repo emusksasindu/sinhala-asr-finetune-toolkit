@@ -1,0 +1,10 @@
+name: finetune
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - portaudio
+  - pysoundfile>=0.12.1
+  - python-sounddevice>=0.4.6

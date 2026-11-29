@@ -1,0 +1,14 @@
+# Whisper fine-tuning (install into conda env finetune)
+torch>=2.1.0
+transformers>=4.40.0
+datasets>=2.19.0
+peft>=0.11.0
+accelerate>=0.30.0
+evaluate>=0.4.0
+jiwer>=3.0.0
+tensorboard>=2.16.0
+torchaudio>=2.1.0
+ctranslate2>=4.4.0
+faster-whisper>=1.0.0
+# Optional on Linux for QLoRA; LoRA fp16 works on Windows without this:
+# bitsandbytes>=0.43.0
